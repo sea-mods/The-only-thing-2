@@ -52,7 +52,7 @@ PMI(A,B)=log(2)(P(A,B)/P(A)\*P(B))
 PPMI(A,B)=max(0,PMI(A,B))
 で表される正の相互情報量(PPMI)を定義する。
 
-
+PPMIそ共起行列に適用することでPPMI行列を得て、
 
 
 
