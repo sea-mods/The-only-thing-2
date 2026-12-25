@@ -581,7 +581,7 @@
           "episodeType": ""
         }
       ],
-      "lastUpdated": 1798188695374,
+      "lastUpdated": 1798191647107,
       "autoDeleteDuration": 0,
       "maxItemsLimit": 25,
       "scanInterval": 0,
@@ -1093,7 +1093,7 @@
           "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/nvidia-mokka-dsx-air-768x432.png"
         }
       ],
-      "lastUpdated": 1798188695752,
+      "lastUpdated": 1798191647517,
       "autoDeleteDuration": 0,
       "maxItemsLimit": 25,
       "scanInterval": 0,
@@ -1680,7 +1680,7 @@
           "episodeType": ""
         }
       ],
-      "lastUpdated": 1798188695831,
+      "lastUpdated": 1798191647612,
       "autoDeleteDuration": 0,
       "maxItemsLimit": 25,
       "scanInterval": 0,
@@ -2196,19 +2196,19 @@
           }
         },
         {
-          "title": "アンプの音をニューラルネットで再現するOSS「NAM」の話",
-          "link": "https://zenn.dev/sdb_blog/articles/0b392bc1362383",
-          "description": "この記事は Social Databank Advent Calendar 2026 の23日目です。 1年ほど前から、数年間ご無沙汰だった趣味のエレキギターを本格的に再開しました。 しばらくはなぜか家にあるJC-120にGT1000をリターン挿しして遊んでいたのですが、最近それなりに良いキャビと昔から憧れていたプリアンプ、パワーアンプを買いました。 Custom Audio Amplifiers 3+SE / Fryette PS-2A / StringDriver SD410 生のアンプはいい音がします。何より所有欲と浪漫があります。 ただし重くてデカくてとにかく重いです。このセット...",
-          "content": "この記事は Social Databank Advent Calendar 2026 の23日目です。 1年ほど前から、数年間ご無沙汰だった趣味のエレキギターを本格的に再開しました。 しばらくはなぜか家にあるJC-120にGT1000をリターン挿しして遊んでいたのですが、最近それなりに良いキャビと昔から憧れていたプリアンプ、パワーアンプを買いました。 Custom Audio Amplifiers 3+SE / Fryette PS-2A / StringDriver SD410 生のアンプはいい音がします。何より所有欲と浪漫があります。 ただし重くてデカくてとにかく重いです。このセット...",
-          "pubDate": "Wed, 23 Dec 2026 08:00:00 GMT",
-          "guid": "https://zenn.dev/sdb_blog/articles/0b392bc1362383",
+          "title": "Rattleで機械学習ライブラリを作ったら、どんな設計になるだろう？",
+          "link": "https://zenn.dev/sunyeul89/articles/rattle-ml-library",
+          "description": "「100点を超えたら100点にする」。こんな関数を書いたとき、どんな点数を渡しても戻り値が100以下になることを、どう確かめますか。 最近、Anthropicが研究用に公開した Rattle というプログラミング言語を知りました。Rustに似た構文で、関数の実装と、その関数が満たすべき数学的な性質を一緒に書けます。 Rattleでは、実装がその性質を満たすことを、AnTTという証明言語を使って検証します。まずは、点数の例で試してみます。 80点なら80点、120点なら100点を返す関数を cap とします。 点数を調整するのは、最後の if の1行です。引数と戻り値の型 u32 は、符号...",
+          "content": "「100点を超えたら100点にする」。こんな関数を書いたとき、どんな点数を渡しても戻り値が100以下になることを、どう確かめますか。 最近、Anthropicが研究用に公開した Rattle というプログラミング言語を知りました。Rustに似た構文で、関数の実装と、その関数が満たすべき数学的な性質を一緒に書けます。 Rattleでは、実装がその性質を満たすことを、AnTTという証明言語を使って検証します。まずは、点数の例で試してみます。 80点なら80点、120点なら100点を返す関数を cap とします。 点数を調整するのは、最後の if の1行です。引数と戻り値の型 u32 は、符号...",
+          "pubDate": "Fri, 25 Dec 2026 07:02:06 GMT",
+          "guid": "https://zenn.dev/sunyeul89/articles/rattle-ml-library",
           "read": false,
           "starred": false,
           "tags": [],
           "feedTitle": "Zennの「機械学習」のフィード",
           "feedUrl": "https://zenn.dev/topics/機械学習/feed",
           "coverImage": "",
-          "summary": "この記事は Social Databank Advent Calendar 2026 の23日目です。 1年ほど前から、数年間ご無沙汰だった趣味のエレキギターを本格的に再開しました。 しばらくはなぜか家にあるJC-120にGT1000をリターン挿しして遊んでいたのですが、最近それなりに良いキャビと昔から憧れていたプリアンプ、パワーアンプを買いました。 Custom Audio Amplifiers 3+SE / Fryette PS-2...",
+          "summary": "「100点を超えたら100点にする」。こんな関数を書いたとき、どんな点数を渡しても戻り値が100以下になることを、どう確かめますか。 最近、Anthropicが研究用に公開した Rattle というプログラミング言語を知りました。Rustに似た構文で、関数の実装と、その関数が満たすべき数学的な性質を一緒に書けます。 Rattleでは、実装がその性質を満たすことを、AnTTという証明言語を使って検証します。まずは、点数の例で試してみます。...",
           "author": "",
           "saved": false,
           "mediaType": "article",
@@ -2218,25 +2218,25 @@
           "category": "",
           "episodeType": "",
           "enclosure": {
-            "url": "https://res.cloudinary.com/zenn/image/upload/s--e8EZ0Zd7--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25A2%25E3%2583%25B3%25E3%2583%2597%25E3%2581%25AE%25E9%259F%25B3%25E3%2582%2592%25E3%2583%258B%25E3%2583%25A5%25E3%2583%25BC%25E3%2583%25A9%25E3%2583%25AB%25E3%2583%258D%25E3%2583%2583%25E3%2583%2588%25E3%2581%25A7%25E5%2586%258D%25E7%258F%25BE%25E3%2581%2599%25E3%2582%258BOSS%25E3%2580%258CNAM%25E3%2580%258D%25E3%2581%25AE%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:TK%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzMyODFjNDczOTguanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25BD%25E3%2583%25BC%25E3%2582%25B7%25E3%2583%25A3%25E3%2583%25AB%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%2590%25E3%2583%25B3%25E3%2582%25AF%2520%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2FjYzA2YzgwZGQuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "url": "https://res.cloudinary.com/zenn/image/upload/s--_nHkUB4v--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Rattle%25E3%2581%25A7%25E6%25A9%259F%25E6%25A2%25B0%25E5%25AD%25A6%25E7%25BF%2592%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2596%25E3%2583%25A9%25E3%2583%25AA%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E3%2581%25A9%25E3%2582%2593%25E3%2581%25AA%25E8%25A8%25AD%25E8%25A8%2588%25E3%2581%25AB%25E3%2581%25AA%25E3%2582%258B%25E3%2581%25A0%25E3%2582%258D%25E3%2581%2586%25EF%25BC%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25B8%25E3%2583%25A5%25E3%2583%25B3%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS0FYNTFHSTU1RUMxekhtVm5tRXhZY281ZlBNSXRxUEVsR3Q5d0pOdGNMMU9UOGhCUU14QT1zOTYtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
             "type": "false",
             "length": "0"
           }
         },
         {
-          "title": "日本語の発音評価は英語と何が違うか：高低アクセントと特殊拍の扱い",
-          "link": "https://zenn.dev/dolphinai_tech/articles/84fabd85e0b226",
-          "description": "DolphinSOE は、英語と日本語の発音評価に対応しています。日本語の発音評価エンジンを設計するにあたり、まず考えたのは、英語ですでに使っている評価の仕組みを、そのまま日本語にも適用できるかということでした。 英語の発音評価では、まず参照テキストを音素列に変換し、録音のどの区間がどの音素に対応するかを特定して、それぞれの音が適切に発音されているかを評価します。さらに、語強勢やイントネーション、意味のまとまりごとの区切りといった韻律の特徴も見て、発話の自然さを評価します。 日本語では、同じ仮名で書かれる「雨（あめ）」と「飴（あめ）」でも、声の高さの変化によって意味が変わります。「おばさ...",
-          "content": "DolphinSOE は、英語と日本語の発音評価に対応しています。日本語の発音評価エンジンを設計するにあたり、まず考えたのは、英語ですでに使っている評価の仕組みを、そのまま日本語にも適用できるかということでした。 英語の発音評価では、まず参照テキストを音素列に変換し、録音のどの区間がどの音素に対応するかを特定して、それぞれの音が適切に発音されているかを評価します。さらに、語強勢やイントネーション、意味のまとまりごとの区切りといった韻律の特徴も見て、発話の自然さを評価します。 日本語では、同じ仮名で書かれる「雨（あめ）」と「飴（あめ）」でも、声の高さの変化によって意味が変わります。「おばさ...",
-          "pubDate": "Wed, 23 Dec 2026 03:14:12 GMT",
-          "guid": "https://zenn.dev/dolphinai_tech/articles/84fabd85e0b226",
+          "title": "店舗×週データでWeb広告の追加予算を配分する（2）ランダムフォレストの予測精度と配分の罠",
+          "link": "https://zenn.dev/haruguri/articles/ad-budget-analysis-2",
+          "description": "ドラッグストアチェーンの来期Web広告予算（週あたり最大300万円の追加枠）をどの店舗にいくら配るか、という意思決定ケース（ad-budget-v1）をPythonで分析する連載の第2回です。 前回の第1回では、データの概観（EDA）を確認したうえで2つの素朴な線形回帰モデルを試し、サイトの提出フォームで裏側のモデルと照合しました。 単回帰（weekly_sales ~ ad_spend）：傾きが 11.4 になり、300万円を配り切ると見込み +729.2万円/週 に対し、実際の純増益は −100.3万円/週（21店中12店で赤字） 全変数の重回帰：決定係数 と当てはまりは非常に良いの...",
+          "content": "ドラッグストアチェーンの来期Web広告予算（週あたり最大300万円の追加枠）をどの店舗にいくら配るか、という意思決定ケース（ad-budget-v1）をPythonで分析する連載の第2回です。 前回の第1回では、データの概観（EDA）を確認したうえで2つの素朴な線形回帰モデルを試し、サイトの提出フォームで裏側のモデルと照合しました。 単回帰（weekly_sales ~ ad_spend）：傾きが 11.4 になり、300万円を配り切ると見込み +729.2万円/週 に対し、実際の純増益は −100.3万円/週（21店中12店で赤字） 全変数の重回帰：決定係数 と当てはまりは非常に良いの...",
+          "pubDate": "Fri, 25 Dec 2026 06:05:16 GMT",
+          "guid": "https://zenn.dev/haruguri/articles/ad-budget-analysis-2",
           "read": false,
           "starred": false,
           "tags": [],
           "feedTitle": "Zennの「機械学習」のフィード",
           "feedUrl": "https://zenn.dev/topics/機械学習/feed",
           "coverImage": "",
-          "summary": "DolphinSOE は、英語と日本語の発音評価に対応しています。日本語の発音評価エンジンを設計するにあたり、まず考えたのは、英語ですでに使っている評価の仕組みを、そのまま日本語にも適用できるかということでした。 英語の発音評価では、まず参照テキストを音素列に変換し、録音のどの区間がどの音素に対応するかを特定して、それぞれの音が適切に発音されているかを評価します。さらに、語強勢やイントネーション、意味のまとまりごとの区切りといった韻律の...",
+          "summary": "ドラッグストアチェーンの来期Web広告予算（週あたり最大300万円の追加枠）をどの店舗にいくら配るか、という意思決定ケース（ad-budget-v1）をPythonで分析する連載の第2回です。 前回の第1回では、データの概観（EDA）を確認したうえで2つの素朴な線形回帰モデルを試し、サイトの提出フォームで裏側のモデルと照合しました。 単回帰（weekly_sales ~ ad_spend）：傾きが 11.4 になり、300万円を配り切る...",
           "author": "",
           "saved": false,
           "mediaType": "article",
@@ -2246,13 +2246,13 @@
           "category": "",
           "episodeType": "",
           "enclosure": {
-            "url": "https://res.cloudinary.com/zenn/image/upload/s--_BPUsqwy--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%2597%25A5%25E6%259C%25AC%25E8%25AA%259E%25E3%2581%25AE%25E7%2599%25BA%25E9%259F%25B3%25E8%25A9%2595%25E4%25BE%25A1%25E3%2581%25AF%25E8%258B%25B1%25E8%25AA%259E%25E3%2581%25A8%25E4%25BD%2595%25E3%2581%258C%25E9%2581%2595%25E3%2581%2586%25E3%2581%258B%25EF%25BC%259A%25E9%25AB%2598%25E4%25BD%258E%25E3%2582%25A2%25E3%2582%25AF%25E3%2582%25BB%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25A8%25E7%2589%25B9%25E6%25AE%258A%25E6%258B%258D%25E3%2581%25AE%25E6%2589%25B1%25E3%2581%2584%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E3%2583%2581%25E3%2583%25A7%25E3%2582%25A6%2520%25E3%2582%25B7%25E3%2583%25A7%25E3%2582%25A6%25E3%2583%258D%25E3%2582%25A4%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzM1ZmZhZTFiNDQuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:DolphinVoice%2520Tech%2520Blog%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzAzM2JhMTE0OGQuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+            "url": "https://res.cloudinary.com/zenn/image/upload/s--pB7Eh9aM--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%25BA%2597%25E8%2588%2597%25C3%2597%25E9%2580%25B1%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E3%2581%25A7Web%25E5%25BA%2583%25E5%2591%258A%25E3%2581%25AE%25E8%25BF%25BD%25E5%258A%25A0%25E4%25BA%2588%25E7%25AE%2597%25E3%2582%2592%25E9%2585%258D%25E5%2588%2586%25E3%2581%2599%25E3%2582%258B%25EF%25BC%25882%25EF%25BC%2589%25E3%2583%25A9%25E3%2583%25B3%25E3%2583%2580%25E3%2583%25A0%25E3%2583%2595%25E3%2582%25A9%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2588%25E3%2581%25AE%25E4%25BA%2588%25E6%25B8%25AC%25E7%25B2%25BE%25E5%25BA%25A6%25E3%2581%25A8%25E9%2585%258D%25E5%2588%2586%25E3%2581%25AE%25E7%25BD%25A0%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Haruguri%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzFlMDU0MTdjMzguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
             "type": "false",
             "length": "0"
           }
         }
       ],
-      "lastUpdated": 1798188696187,
+      "lastUpdated": 1798191647712,
       "autoDeleteDuration": 0,
       "maxItemsLimit": 25,
       "scanInterval": 0,
@@ -2824,7 +2824,7 @@
           }
         }
       ],
-      "lastUpdated": 1798188696219,
+      "lastUpdated": 1798191647746,
       "autoDeleteDuration": 0,
       "maxItemsLimit": 25,
       "scanInterval": 0,
@@ -3396,7 +3396,7 @@
           }
         }
       ],
-      "lastUpdated": 1798188696247,
+      "lastUpdated": 1798191647786,
       "autoDeleteDuration": 0,
       "maxItemsLimit": 25,
       "scanInterval": 0,
@@ -3968,7 +3968,7 @@
           }
         }
       ],
-      "lastUpdated": 1798188696283,
+      "lastUpdated": 1798191647834,
       "autoDeleteDuration": 0,
       "maxItemsLimit": 25,
       "scanInterval": 0,
@@ -4540,7 +4540,7 @@
           }
         }
       ],
-      "lastUpdated": 1798188696319,
+      "lastUpdated": 1798191647897,
       "autoDeleteDuration": 0,
       "maxItemsLimit": 25,
       "scanInterval": 0,
@@ -5112,7 +5112,7 @@
           }
         }
       ],
-      "lastUpdated": 1798188696362,
+      "lastUpdated": 1798191647944,
       "autoDeleteDuration": 0,
       "maxItemsLimit": 25,
       "scanInterval": 0,
